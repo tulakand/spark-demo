@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spark Apparel Sublimation — Greatness Is Customized</title>
+    <meta name="description" content="Spark Apparel — konveksi & sublimasi custom di Subang. Jersey, kaos, kemeja, bendera, dan merchandise dengan harga transparan. Konsultasi gratis via WhatsApp.">
+    <link rel="canonical" href="https://tulakand.github.io/spark-demo/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Spark Apparel Sublimation">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Spark Apparel Sublimation — Greatness Is Customized">
+    <meta property="og:description" content="Konveksi & sublimasi custom di Subang. Jersey, kaos, kemeja, bendera, dan merchandise. Konsultasi gratis via WhatsApp.">
+    <meta property="og:url" content="https://tulakand.github.io/spark-demo/">
+    <meta property="og:image" content="https://tulakand.github.io/spark-demo/assets/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/logo-spark.png">
+    <link rel="apple-touch-icon" href="assets/logo-spark.png">
+    <meta name="theme-color" content="#008080">
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Montserrat untuk Headline, Inter untuk Body -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #111111; }
+        h1, h2, h3, .font-headline { font-family: 'Montserrat', sans-serif; }
+        
+        /* Custom Scrollbar untuk Portofolio */
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-white text-[#111111] antialiased overflow-x-hidden">
+
+    <!-- 0. WELCOME / SPLASH SCREEN (muncul sekali per browser) -->
+    <div id="sparkWelcome" class="spark-welcome" hidden role="dialog" aria-modal="true"
+         aria-label="Selamat datang di Spark Apparel. Tekan tombol WELCOME untuk masuk ke beranda.">
+        <div class="spark-welcome__inner">
+            <svg class="spark-welcome__scene" viewBox="0 0 1200 520" role="img"
+                 aria-label="Ilustrasi ruang ganti Spark Apparel: orang berjalan menuju locker, jersey tergantung, dan lampu sorot">
+                <defs>
+                    <linearGradient id="swBeam" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+                        <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                    </linearGradient>
+
+                    <g id="swLockerDoor">
+                        <rect width="50" height="138" fill="#0B0B0B" stroke="#ffffff" stroke-width="2.5"/>
+                        <g stroke="#ffffff" stroke-width="2" stroke-linecap="round">
+                            <line x1="12" y1="16" x2="38" y2="16"/>
+                            <line x1="12" y1="23" x2="38" y2="23"/>
+                            <line x1="12" y1="30" x2="38" y2="30"/>
+                            <line x1="12" y1="37" x2="38" y2="37"/>
+                            <line x1="25" y1="58" x2="25" y2="82" stroke-width="3"/>
+                            <line x1="12" y1="100" x2="38" y2="100"/>
+                            <line x1="12" y1="107" x2="38" y2="107"/>
+                            <line x1="12" y1="114" x2="38" y2="114"/>
+                            <line x1="12" y1="121" x2="38" y2="121"/>
+                        </g>
+                    </g>
+
+                    <g id="swTrophy" fill="#ffffff">
+                        <path d="M-12 -14 L12 -14 L10 2 Q0 10 -10 2 Z"/>
+                        <path d="M-12 -10 q-8 1 -7 8 q1 6 7 6" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+                        <path d="M12 -10 q8 1 7 8 q-1 6 -7 6" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+                        <rect x="-2.5" y="6" width="5" height="7"/>
+                        <rect x="-9" y="13" width="18" height="4"/>
+                    </g>
+
+                    <g id="swBall" fill="none" stroke="#ffffff" stroke-width="2.5">
+                        <circle r="13"/>
+                        <line x1="0" y1="-13" x2="0" y2="13"/>
+                        <line x1="-13" y1="0" x2="13" y2="0"/>
+                        <path d="M-9 -9 Q0 0 -9 9"/>
+                        <path d="M9 -9 Q0 0 9 9"/>
+                    </g>
+
+                    <g id="swVolley" fill="none" stroke="#ffffff" stroke-width="2.5">
+                        <circle r="13"/>
+                        <path d="M-13 0 Q-3 -10 8 -10"/>
+                        <path d="M-4 -12 Q5 0 2 12"/>
+                        <path d="M13 0 Q4 10 -7 10"/>
+                    </g>
+                </defs>
+
+                <!-- Lampu sorot -->
+                <g class="sw-lamps" fill="#0B0B0B">
+                    <g class="sw-lamp" style="animation-delay:.04s">
+                        <rect x="300" y="22" width="100" height="10"/>
+                        <rect x="344" y="32" width="12" height="6"/>
+                        <polygon points="308,32 324,32 320,52 312,52"/>
+                        <polygon points="313,52 319,52 331,132 301,132" fill="url(#swBeam)"/>
+                        <polygon points="330,32 346,32 342,52 334,52"/>
+                        <polygon points="335,52 341,52 353,132 323,132" fill="url(#swBeam)"/>
+                        <polygon points="354,32 370,32 366,52 358,52"/>
+                        <polygon points="359,52 365,52 377,132 347,132" fill="url(#swBeam)"/>
+                        <polygon points="376,32 392,32 388,52 380,52"/>
+                        <polygon points="381,52 387,52 399,132 369,132" fill="url(#swBeam)"/>
+                    </g>
+                    <g class="sw-lamp" style="animation-delay:.12s">
+                        <rect x="485" y="22" width="100" height="10"/>
+                        <rect x="529" y="32" width="12" height="6"/>
+                        <polygon points="493,32 509,32 505,52 497,52"/>
+                        <polygon points="498,52 504,52 516,132 486,132" fill="url(#swBeam)"/>
+                        <polygon points="515,32 531,32 527,52 519,52"/>
+                        <polygon points="520,52 526,52 538,132 508,132" fill="url(#swBeam)"/>
+                        <polygon points="539,32 555,32 551,52 543,52"/>
+                        <polygon points="544,52 550,52 562,132 532,132" fill="url(#swBeam)"/>
+                        <polygon points="561,32 577,32 573,52 565,52"/>
+                        <polygon points="566,52 572,52 584,132 554,132" fill="url(#swBeam)"/>
+                    </g>
+                    <g class="sw-lamp" style="animation-delay:.20s">
+                        <rect x="670" y="22" width="100" height="10"/>
+                        <rect x="714" y="32" width="12" height="6"/>
+                        <polygon points="678,32 694,32 690,52 682,52"/>
+                        <polygon points="683,52 689,52 701,132 671,132" fill="url(#swBeam)"/>
+                        <polygon points="700,32 716,32 712,52 704,52"/>
+                        <polygon points="705,52 711,52 723,132 693,132" fill="url(#swBeam)"/>
+                        <polygon points="724,32 740,32 736,52 728,52"/>
+                        <polygon points="729,52 735,52 747,132 717,132" fill="url(#swBeam)"/>
+                        <polygon points="746,32 762,32 758,52 750,52"/>
+                        <polygon points="751,52 757,52 769,132 739,132" fill="url(#swBeam)"/>
+                    </g>
+                    <g class="sw-lamp" style="animation-delay:.28s">
+                        <rect x="855" y="22" width="100" height="10"/>
+                        <rect x="899" y="32" width="12" height="6"/>
+                        <polygon points="863,32 879,32 875,52 867,52"/>
+                        <polygon points="868,52 874,52 886,132 856,132" fill="url(#swBeam)"/>
+                        <polygon points="885,32 901,32 897,52 889,52"/>
+                        <polygon points="890,52 896,52 908,132 878,132" fill="url(#swBeam)"/>
+                        <polygon points="909,32 925,32 921,52 913,52"/>
+                        <polygon points="914,52 920,52 932,132 902,132" fill="url(#swBeam)"/>
+                        <polygon points="931,32 947,32 943,52 935,52"/>
+                        <polygon points="936,52 942,52 954,132 924,132" fill="url(#swBeam)"/>
+                    </g>
+                </g>
+
+                <!-- Adegan ruang ganti -->
+                <g class="sw-scene">
+                    <!-- Alas abu & dinding hitam -->
+                    <rect x="318" y="350" width="624" height="90" fill="#8F9498"/>
+                    <rect x="318" y="140" width="624" height="210" fill="#0B0B0B"/>
+
+                    <!-- Locker -->
+                    <use href="#swLockerDoor" x="334" y="150"/>
+                    <use href="#swLockerDoor" x="392" y="150"/>
+                    <use href="#swLockerDoor" x="450" y="150"/>
+                    <use href="#swLockerDoor" x="334" y="296"/>
+                    <use href="#swLockerDoor" x="392" y="296"/>
+                    <use href="#swLockerDoor" x="450" y="296"/>
+
+                    <!-- Panel logo Spark -->
+                    <polygon points="566,212 598,212 586,246 602,246 566,288 578,252 562,252" fill="#ffffff"/>
+                    <text x="610" y="254" font-family="Montserrat, Arial, sans-serif" font-size="34" font-weight="900"
+                          fill="#ffffff" letter-spacing="1">SPARK</text>
+                    <text x="611" y="274" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="600"
+                          fill="#ffffff" opacity="0.75" letter-spacing="1.7">APPAREL SUBLIMATION</text>
+
+                    <!-- Panel kanan: ikon & jersey -->
+                    <g fill="#ffffff">
+                        <rect x="738" y="140" width="3" height="300"/>
+                        <rect x="838" y="140" width="3" height="300"/>
+                        <rect x="940" y="140" width="3" height="300"/>
+                        <rect x="740" y="234" width="200" height="3"/>
+                    </g>
+
+                    <use href="#swTrophy" x="768" y="188"/>
+                    <use href="#swBall" x="812" y="188"/>
+                    <use href="#swVolley" x="868" y="188"/>
+                    <use href="#swTrophy" x="912" y="188"/>
+
+                    <!-- Jersey 1 -->
+                    <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+                        <line x1="790" y1="252" x2="790" y2="290"/>
+                        <path d="M772 292 L790 262 L808 292"/>
+                    </g>
+                    <path d="M768 305 L782 288 L798 288 L812 305 L828 322 L816 336 L806 324 L806 380 L774 380 L774 324 L764 336 L752 322 Z"
+                          fill="#ffffff"/>
+                    <path d="M782 288 L790 300 L798 288 Z" fill="#0B0B0B"/>
+                    <text x="790" y="362" font-family="Montserrat, Arial, sans-serif" font-size="26" font-weight="800"
+                          fill="#0B0B0B" text-anchor="middle">1</text>
+
+                    <!-- Jersey 2 (kemeja) -->
+                    <g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+                        <line x1="890" y1="252" x2="890" y2="290"/>
+                        <path d="M872 292 L890 262 L908 292"/>
+                    </g>
+                    <path d="M868 305 L882 288 L898 288 L912 305 L928 322 L916 336 L906 324 L906 380 L874 380 L874 324 L864 336 L852 322 Z"
+                          fill="#ffffff"/>
+                    <path d="M882 288 L890 304 L898 288" fill="none" stroke="#0B0B0B" stroke-width="2.5"/>
+                    <g fill="#0B0B0B">
+                        <circle cx="890" cy="318" r="2.2"/>
+                        <circle cx="890" cy="338" r="2.2"/>
+                        <circle cx="890" cy="358" r="2.2"/>
+                    </g>
+
+                    <!-- Garis lantai & bayangan -->
+                    <rect x="190" y="440" width="760" height="6" fill="#ffffff"/>
+                    <ellipse cx="214" cy="444" rx="46" ry="6" fill="#002B2B" opacity="0.35"/>
+
+                    <!-- Orang berjalan -->
+                    <g class="sw-person" fill="none" stroke="#0B0B0B" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="212" cy="252" r="19" fill="#0B0B0B" stroke="none"/>
+                        <path d="M212 272 L210 334" stroke-width="30"/>
+                        <path d="M210 288 L188 316 L180 342" stroke-width="15"/>
+                        <path d="M214 292 L240 304 L250 284" stroke-width="15"/>
+                        <path d="M210 332 L194 384 L186 436" stroke-width="18"/>
+                        <path d="M214 334 L234 382 L244 436" stroke-width="18"/>
+                    </g>
+                </g>
+            </svg>
+
+            <button id="sparkWelcomeBtn" type="button" class="spark-welcome__btn">WELCOME</button>
+        </div>
+    </div>
+    <script src="js/welcome.js"></script>
+
+    <!-- 1. NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Spark (Kiri) -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" aria-label="Spark Apparel Sublimation">
+                        <img height="225" width="1024" src="assets/spark_logo.png" alt="Spark Apparel Sublimation" class="h-10 w-auto object-contain">
+                    </a>
+                </div>
+
+                <!-- Menu Navigasi & CTA (Dikelompokkan di Kanan - Desktop) -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="product.html" class="text-xs font-semibold uppercase tracking-wider hover:text-[#008080] transition">Product</a>
+                    <a href="katalog.html" class="text-xs font-semibold uppercase tracking-wider hover:text-[#008080] transition">Katalog</a>
+                    <a href="portofolio.html" class="text-xs font-semibold uppercase tracking-wider hover:text-[#008080] transition">Portofolio</a>
+                    <a href="#tentang-kami" class="text-xs font-semibold uppercase tracking-wider hover:text-[#008080] transition">Tentang Kami</a>
+                    <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20konsultasi%20produk%20custom." target="_blank" rel="noopener noreferrer" class="bg-[#111111] text-white px-6 py-2.5 rounded-full text-sm font-medium hover:bg-[#005A5A] transition">
+                        Hubungi Kami
+                    </a>
+                </div>
+
+                <!-- Hamburger Menu (Mobile Only) -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="text-[#111111] hover:text-[#008080] focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobileDrawer" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-5 space-y-4">
+            <a href="product.html" class="block text-sm font-semibold uppercase tracking-wider hover:text-[#008080]">Product</a>
+            <a href="katalog.html" class="block text-sm font-semibold uppercase tracking-wider hover:text-[#008080]">Katalog</a>
+            <a href="portofolio.html" class="block text-sm font-semibold uppercase tracking-wider hover:text-[#008080]">Portofolio</a>
+            <a href="#tentang-kami" class="block text-sm font-semibold uppercase tracking-wider hover:text-[#008080]">Tentang Kami</a>
+            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20konsultasi%20produk%20custom." target="_blank" rel="noopener noreferrer" class="inline-block bg-[#111111] text-white px-6 py-2.5 rounded-full text-sm font-medium">
+                Hubungi Kami
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION (Full-Width Video Background) -->
+    <section class="relative h-[85vh] min-h-[540px] flex items-end justify-start bg-[#111111] overflow-hidden">
+        <!-- Foto Hero (background full-width) -->
+        <img decoding="async" height="756" width="1344" id="heroImg" src="assets/hero-apparel.jpg" alt="Spark Apparel Sublimation" fetchpriority="high" class="hero-kenburns absolute inset-0 w-full h-full object-cover object-center">
+
+        <!-- Overlay Gradient Gelap (Kiri ke Kanan) -->
+        <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent"></div>
+
+        <!-- Content (Rata Kiri) -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pb-16 md:pb-24">
+            <div class="max-w-2xl text-white">
+                <h1 id="heroHeadline" class="hero-anim delay-1 font-headline font-black text-6xl md:text-8xl leading-[0.92] tracking-tighter uppercase mb-4">
+                    SPARK
+                </h1>
+                <div class="hero-anim delay-3 mt-8">
+                    <a id="heroCta" href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20bikin%20produk%20custom." target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-[#111111] font-semibold px-8 py-4 rounded-full hover:scale-105 transition transform duration-300 shadow-lg">
+                        Mulai Desain Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. FEATURED SERVICES (Dua Kartu Besar) -->
+    <section id="product" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Card 1: PRODUCT -->
+            <a href="product.html" class="relative h-[500px] group overflow-hidden block">
+                <img height="864" width="1152" src="assets/kaos.jpg" alt="Kaos Custom Spark Apparel" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-8 text-white w-full">
+                    <h3 class="font-headline font-black text-3xl mb-6 uppercase tracking-tight">PRODUCT</h3>
+                    <span class="inline-block bg-white text-[#111111] px-6 py-2.5 rounded-full text-sm font-semibold group-hover:scale-105 transition transform duration-300">
+                        Lihat Produk
+                    </span>
+                </div>
+            </a>
+
+            <!-- Card 2: KATALOG -->
+            <a href="katalog.html" class="relative h-[500px] group overflow-hidden block">
+                <img height="864" width="1152" src="assets/featured-accessories.jpg" alt="Katalog Aksesoris dan Bendera" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-8 text-white w-full">
+                    <h3 class="font-headline font-black text-3xl mb-6 uppercase tracking-tight">KATALOG</h3>
+                    <span class="inline-block bg-white text-[#111111] px-6 py-2.5 rounded-full text-sm font-semibold group-hover:scale-105 transition transform duration-300">
+                        Lihat Katalog
+                    </span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- 4. MADE BY SPARK (Portfolio - Horizontal Scroll) -->
+    <section id="portofolio" class="py-20 bg-[#F5F5F5] overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10 text-center">
+            <h2 class="font-headline font-black text-4xl uppercase tracking-tighter">MADE BY SPARK</h2>
+        </div>
+        
+        <!-- Scroll Container -->
+        <div class="flex md:justify-center overflow-x-auto space-x-6 pb-4 px-4 sm:px-6 lg:px-8 hide-scrollbar snap-x">
+            <!-- Item 1: JERSEY -->
+            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20bikin%20Jersey." target="_blank" rel="noopener noreferrer" class="flex-shrink-0 w-[280px] md:w-[360px] snap-start group cursor-pointer">
+                <div class="relative h-[380px] md:h-[460px] overflow-hidden mb-4 bg-gray-200">
+                    <img height="756" width="1344" src="assets/hero-apparel.jpg" alt="Jersey Custom" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </div>
+                <h4 class="font-headline font-extrabold text-xl uppercase tracking-tight">JERSEY</h4>
+            </a>
+
+            <!-- Item 2: KAOS -->
+            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20bikin%20Kaos." target="_blank" rel="noopener noreferrer" class="flex-shrink-0 w-[280px] md:w-[360px] snap-start group cursor-pointer">
+                <div class="relative h-[380px] md:h-[460px] overflow-hidden mb-4 bg-gray-200">
+                    <img height="864" width="1152" src="assets/kaos.jpg" alt="Kaos Custom" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </div>
+                <h4 class="font-headline font-extrabold text-xl uppercase tracking-tight">KAOS</h4>
+            </a>
+
+            <!-- Item 3: SERAGAM -->
+            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20bikin%20Seragam." target="_blank" rel="noopener noreferrer" class="flex-shrink-0 w-[280px] md:w-[360px] snap-start group cursor-pointer">
+                <div class="relative h-[380px] md:h-[460px] overflow-hidden mb-4 bg-gray-200">
+                    <img height="864" width="1152" src="assets/kemeja.jpg" alt="Seragam Custom" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </div>
+                <h4 class="font-headline font-extrabold text-xl uppercase tracking-tight">SERAGAM</h4>
+            </a>
+
+            <!-- Item 4: PRODUK LAINNYA -->
+            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20bikin%20Lanyard,%20Topi,%20Bendera,%20atau%20Spanduk." target="_blank" rel="noopener noreferrer" class="flex-shrink-0 w-[280px] md:w-[360px] snap-start group cursor-pointer">
+                <div class="relative h-[380px] md:h-[460px] overflow-hidden mb-4 bg-gray-200">
+                    <img height="864" width="1152" src="assets/featured-accessories.jpg" alt="Produk Lainnya" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </div>
+                <h4 class="font-headline font-extrabold text-xl uppercase tracking-tight">PRODUK LAINNYA</h4>
+            </a>
+        </div>
+    </section>
+
+    <!-- 5. CARA ORDER -->
+    <section id="cara-order" class="py-24 bg-white text-center px-4 border-t border-gray-200">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-headline font-black text-4xl md:text-5xl uppercase tracking-tighter mb-14">CARA ORDER</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-left">
+                <div>
+                    <h3 class="font-headline font-black text-4xl text-[#008080] mb-2">01</h3>
+                    <h4 class="font-bold text-base mb-1">Konsultasi</h4>
+                    <p class="text-gray-500 text-sm">Via WA atau datang ke workshop.</p>
+                </div>
+                <div>
+                    <h3 class="font-headline font-black text-4xl text-[#008080] mb-2">02</h3>
+                    <h4 class="font-bold text-base mb-1">DP &amp; Desain</h4>
+                    <p class="text-gray-500 text-sm">Konfirmasi desain dan DP 50%.</p>
+                </div>
+                <div>
+                    <h3 class="font-headline font-black text-4xl text-[#008080] mb-2">03</h3>
+                    <h4 class="font-bold text-base mb-1">Produksi</h4>
+                    <p class="text-gray-500 text-sm">Pengerjaan dengan mesin presisi.</p>
+                </div>
+                <div>
+                    <h3 class="font-headline font-black text-4xl text-[#008080] mb-2">04</h3>
+                    <h4 class="font-bold text-base mb-1">Pelunasan</h4>
+                    <p class="text-gray-500 text-sm">Pelunasan, ambil, atau kirim.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. INSIDE SPARK (Tentang Kami) -->
+    <section id="tentang-kami" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-gray-200">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="font-headline font-black text-4xl md:text-5xl uppercase tracking-tighter mb-6">TENTANG SPARK</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    Spark Apparel adalah perusahaan produksi pakaian jadi (garment &amp; apparel) yang melayani pembuatan pesanan massal maupun kebutuhan brand lokal, instansi, komunitas, dan perusahaan. Didukung oleh tenaga kerja terampil dan alur produksi yang terstruktur, kami menghadirkan hasil jahitan yang rapi, bahan yang nyaman, serta ketepatan waktu pengerjaan.
+                </p>
+            </div>
+            <div>
+                <img decoding="async" loading="lazy" height="864" width="1152" src="assets/featured-apparel.jpg" alt="Detail kain sublimasi Spark Apparel" class="w-full h-[420px] object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. LOKASI (Google Maps) -->
+    <section id="lokasi" class="bg-white border-t border-gray-200 pt-20 pb-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 text-center">
+            <h2 class="font-headline font-black text-4xl md:text-5xl uppercase tracking-tighter mb-3">KUNJUNGI KAMI</h2>
+            <p class="text-gray-600 text-sm md:text-base max-w-2xl mx-auto">
+                Jl. Pejuang 45 No.4, Cigadung, Kec. Subang, Kabupaten Subang, Jawa Barat
+            </p>
+        </div>
+
+        <div class="w-full h-[400px] md:h-[480px] bg-gray-100">
+            <iframe
+                title="Lokasi SPARK APPAREL SUBLIM & KONVEKSI"
+                src="https://www.google.com/maps?q=Jl.+Pejuang+45+No.4,+Cigadung,+Kec.+Subang,+Kabupaten+Subang,+Jawa+Barat&output=embed"
+                class="w-full h-full border-0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <div class="py-6 text-center bg-white">
+            <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Pejuang+45+No.4,+Cigadung,+Kec.+Subang,+Kabupaten+Subang,+Jawa+Barat" target="_blank" rel="noopener noreferrer" class="inline-block text-sm font-semibold border-b-2 border-[#111111] pb-0.5 hover:text-[#008080] hover:border-[#008080] transition">
+                Buka di Google Maps &rarr;
+            </a>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-white border-t border-gray-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8 mb-12">
+                <!-- Col 1: Resources -->
+                <div>
+                    <h4 class="font-bold text-xs uppercase tracking-wider mb-4 text-[#111111]">Resources</h4>
+                    <ul class="space-y-3 text-gray-500 text-sm">
+                        <li><a href="#cara-order" class="hover:text-[#111111]">Cara Order</a></li>
+                        <li><a href="katalog.html" class="hover:text-[#111111]">Katalog</a></li>
+                    </ul>
+                </div>
+                <!-- Col 2: Help -->
+                <div>
+                    <h4 class="font-bold text-xs uppercase tracking-wider mb-4 text-[#111111]">Help</h4>
+                    <ul class="space-y-3 text-gray-500 text-sm">
+                        <li>
+                            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20butuh%20bantuan." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-[#111111]">
+                                <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                <span>+62 851-3872-7374</span>
+                            </a>
+                        </li>
+                        <li><a href="mailto:cust.spark@gmail.com" class="hover:text-[#111111]">cust.spark@gmail.com</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3: Follow Us -->
+                <div>
+                    <h4 class="font-bold text-xs uppercase tracking-wider mb-4 text-[#111111]">Follow Us</h4>
+                    <ul class="space-y-3 text-gray-500 text-sm">
+                        <li>
+                            <a href="https://www.instagram.com/spark.apparel.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 hover:text-[#111111] transition">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></svg>
+                                <span>Instagram</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.tiktok.com/@spark_apparel.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 hover:text-[#111111] transition">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.19 8.19 0 0 0 4.76 1.52V6.8a4.84 4.84 0 0 1-1-.11Z"/></svg>
+                                <span>TikTok</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://facebook.com/spark.apparel" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 hover:text-[#111111] transition">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg>
+                                <span>Facebook</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-200 text-xs text-gray-600">
+                <p>Copyright &copy; 2026 Spark Apparel. All rights reserved. | Lokasi: Subang, Jawa Barat, Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        if (mobileMenuBtn && mobileDrawer) {
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileDrawer.classList.toggle('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+            });
+            mobileDrawer.querySelectorAll('a').forEach((link) => {
+                link.addEventListener('click', () => {
+                    mobileDrawer.classList.add('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+    </script>
+
+    <!-- Supabase (konten hero dinamis) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/home-content.js"></script>
+    <script src="js/animations.js" defer></script>
+</body>
+</html>

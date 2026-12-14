@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Gallery — Spark Apparel Sublimation</title>
+    <meta name="description" content="Galeri produk custom Spark Apparel: jersey, kaos, kemeja, bendera, dan aksesoris. Full sublimasi dengan warna tajam dan bahan pilihan.">
+    <link rel="canonical" href="https://tulakand.github.io/spark-demo/product.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Spark Apparel Sublimation">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Galeri Produk — Spark Apparel Sublimation">
+    <meta property="og:description" content="Jersey, kaos, kemeja, bendera, dan aksesoris custom. Full sublimasi dengan warna tajam dan bahan pilihan.">
+    <meta property="og:url" content="https://tulakand.github.io/spark-demo/product.html">
+    <meta property="og:image" content="https://tulakand.github.io/spark-demo/assets/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/logo-spark.png">
+    <link rel="apple-touch-icon" href="assets/logo-spark.png">
+    <meta name="theme-color" content="#008080">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #111111; }
+        h1, h2, h3, .font-headline { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-[#111111] antialiased overflow-x-hidden min-h-screen flex flex-col">
+        <!-- Top Bar Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <a href="index.html" aria-label="Spark Apparel Sublimation" class="flex-shrink-0">
+                <img height="225" width="1024" src="assets/spark_logo.png" alt="Spark Apparel Sublimation" class="h-8 w-auto object-contain">
+            </a>
+            <nav class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider" aria-label="Navigasi utama">
+                <a href="product.html" class="transition text-[#008080]" aria-current="page">Product</a>
+                <a href="katalog.html" class="transition hover:text-[#008080]">Katalog</a>
+                <a href="portofolio.html" class="transition hover:text-[#008080]">Portofolio</a>
+                <a href="index.html#tentang-kami" class="transition hover:text-[#008080]">Tentang Kami</a>
+            </nav>
+            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20konsultasi%20produk%20custom." target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center bg-[#111111] text-white px-5 py-2.5 rounded-full text-xs font-medium whitespace-nowrap hover:bg-[#005A5A] transition">Hubungi Kami</a>
+            <div class="flex items-center gap-4">
+                <a href="index.html" id="backLink" onclick="history.back(); return false;" aria-label="Kembali" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#008080] transition">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+                    <span class="hidden sm:inline">Kembali</span>
+                </a>
+                <span class="hidden sm:block h-4 w-px bg-gray-300" aria-hidden="true"></span>
+                <a href="index.html" aria-label="Beranda" class="inline-flex items-center gap-2 text-sm font-semibold hover:text-[#008080] transition">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18m0 0l-7-7m7 7l-7 7"/></svg>
+                    <span>Beranda</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-12 pb-24">
+        <!-- 2. Header & Main Filters -->
+        <header class="text-center mb-8">
+            <h1 class="font-headline font-black text-5xl md:text-7xl uppercase tracking-tighter">PRODUCT</h1>
+        </header>
+
+        <div class="flex flex-wrap items-center justify-center gap-2.5 mb-5" id="mainFilters">
+            <button type="button" data-cat="all" class="main-filter-btn bg-[#111111] text-white px-6 py-2 rounded-full text-sm font-medium transition">Semua</button>
+            <button type="button" data-cat="kaos" class="main-filter-btn bg-[#F5F5F5] text-[#111111] px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">Kaos</button>
+            <button type="button" data-cat="jersey" class="main-filter-btn bg-[#F5F5F5] text-[#111111] px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">Jersey</button>
+            <button type="button" data-cat="kemeja" class="main-filter-btn bg-[#F5F5F5] text-[#111111] px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">Kemeja</button>
+            <button type="button" data-cat="bendera" class="main-filter-btn bg-[#F5F5F5] text-[#111111] px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">Bendera</button>
+            <button type="button" data-cat="aksesoris" class="main-filter-btn bg-[#F5F5F5] text-[#111111] px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition">Produk Lainnya</button>
+            <select id="sortSelect" aria-label="Urutkan Produk" class="bg-[#F5F5F5] text-[#111111] px-5 py-2 rounded-full text-sm font-medium border border-gray-200 focus:outline-none focus:border-[#008080]">
+                <option value="terbaru">Terbaru</option>
+                <option value="terlama">Terlama</option>
+                <option value="random">Random</option>
+            </select>
+        </div>
+
+        <!-- 3. Sub-Filters (Dinamis) -->
+        <div id="subFilters" class="hidden flex-wrap justify-center gap-2 mb-10"></div>
+
+        <!-- 4. Pinterest Masonry Grid -->
+        <div class="columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4 mt-8" id="masonryGrid">
+            <article class="masonry-item break-inside-avoid group relative overflow-hidden bg-gray-100" data-cat="jersey" data-sub="Jersey Bola">
+                <a aria-label="Tanya Jersey Tim via WhatsApp" href="https://wa.me/6285138727374?text=Halo%20Spark%2C%20saya%20mau%20tanya%20produk%20Jersey%20Tim." target="_blank" rel="noopener noreferrer" class="block">
+                    <img height="756" width="1344" src="assets/hero-apparel.jpg" alt="Jersey Bola Custom" class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </a>
+                <button type="button" data-name="Jersey Tim" aria-label="Sukai Jersey Tim" aria-pressed="false"
+                    class="like-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 flex items-center justify-center text-[#008080] hover:scale-110 transition shadow">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="masonry-item break-inside-avoid group relative overflow-hidden bg-gray-100" data-cat="kaos" data-sub="Kaos Gathering">
+                <a aria-label="Tanya Kaos Combed 30s via WhatsApp" href="https://wa.me/6285138727374?text=Halo%20Spark%2C%20saya%20mau%20tanya%20produk%20Kaos%20Combed%2030s." target="_blank" rel="noopener noreferrer" class="block">
+                    <img height="864" width="1152" src="assets/kaos.jpg" alt="Kaos Gathering" class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </a>
+                <button type="button" data-name="Kaos Combed 30s" aria-label="Sukai Kaos Combed 30s" aria-pressed="false"
+                    class="like-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 flex items-center justify-center text-[#008080] hover:scale-110 transition shadow">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="masonry-item break-inside-avoid group relative overflow-hidden bg-gray-100" data-cat="aksesoris" data-sub="Lanyard">
+                <a aria-label="Tanya Lanyard Tissue via WhatsApp" href="https://wa.me/6285138727374?text=Halo%20Spark%2C%20saya%20mau%20tanya%20produk%20Lanyard%20Tissue." target="_blank" rel="noopener noreferrer" class="block">
+                    <img height="804" width="560" src="assets/lanyard.jpg" alt="Lanyard Event" class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </a>
+                <button type="button" data-name="Lanyard Tissue" aria-label="Sukai Lanyard Tissue" aria-pressed="false"
+                    class="like-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 flex items-center justify-center text-[#008080] hover:scale-110 transition shadow">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="masonry-item break-inside-avoid group relative overflow-hidden bg-gray-100" data-cat="jersey" data-sub="Jersey Esport">
+                <a aria-label="Tanya Jersey Pro Team via WhatsApp" href="https://wa.me/6285138727374?text=Halo%20Spark%2C%20saya%20mau%20tanya%20produk%20Jersey%20Pro%20Team." target="_blank" rel="noopener noreferrer" class="block">
+                    <img height="648" width="864" src="assets/jersey-detail.jpg" alt="Jersey Esport" class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </a>
+                <button type="button" data-name="Jersey Pro Team" aria-label="Sukai Jersey Pro Team" aria-pressed="false"
+                    class="like-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 flex items-center justify-center text-[#008080] hover:scale-110 transition shadow">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="masonry-item break-inside-avoid group relative overflow-hidden bg-gray-100" data-cat="bendera" data-sub="Bendera Komunitas">
+                <a aria-label="Tanya Bendera Satin via WhatsApp" href="https://wa.me/6285138727374?text=Halo%20Spark%2C%20saya%20mau%20tanya%20produk%20Bendera%20Satin." target="_blank" rel="noopener noreferrer" class="block">
+                    <img height="824" width="592" src="assets/bendera.jpg" alt="Bendera Custom" class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </a>
+                <button type="button" data-name="Bendera Satin" aria-label="Sukai Bendera Satin" aria-pressed="false"
+                    class="like-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 flex items-center justify-center text-[#008080] hover:scale-110 transition shadow">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                </button>
+            </article>
+
+            <article class="masonry-item break-inside-avoid group relative overflow-hidden bg-gray-100" data-cat="kemeja" data-sub="Kemeja Kantor">
+                <a aria-label="Tanya Kemeja Seragam via WhatsApp" href="https://wa.me/6285138727374?text=Halo%20Spark%2C%20saya%20mau%20tanya%20produk%20Kemeja%20Seragam." target="_blank" rel="noopener noreferrer" class="block">
+                    <img height="864" width="1152" src="assets/kemeja.jpg" alt="Kemeja Seragam" class="w-full h-auto object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                </a>
+                <button type="button" data-name="Kemeja Seragam" aria-label="Sukai Kemeja Seragam" aria-pressed="false"
+                    class="like-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 flex items-center justify-center text-[#008080] hover:scale-110 transition shadow">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                </button>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-8 text-center text-xs text-gray-600">
+        <p>Copyright &copy; 2026 Spark Apparel. All rights reserved. | Lokasi: Subang, Jawa Barat, Indonesia</p>
+        <p class="mt-2"><a href="mailto:cust.spark@gmail.com" class="hover:text-[#111111]">cust.spark@gmail.com</a></p>
+    </footer>
+
+<!-- Supabase (galeri produk dinamis) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/animations.js" defer></script>
+</body>
+</html>
