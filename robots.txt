@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Jangan indeks area admin dan file database
+Disallow: /admin/
+Disallow: /supabase/
+
+Sitemap: https://tulakand.github.io/spark-demo/sitemap.xml

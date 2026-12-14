@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricelist &amp; Katalog — Spark Apparel Sublimation</title>
+    <meta name="description" content="Pricelist dan katalog Spark Apparel: harga kaos, jersey, dan kemeja custom mulai Rp 60.000. Ukuran lengkap, konsultasi gratis via WhatsApp.">
+    <link rel="canonical" href="https://tulakand.github.io/spark-demo/katalog.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Spark Apparel Sublimation">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Pricelist &amp; Katalog — Spark Apparel Sublimation">
+    <meta property="og:description" content="Harga kaos, jersey, dan kemeja custom mulai Rp 60.000. Ukuran lengkap, konsultasi gratis via WhatsApp.">
+    <meta property="og:url" content="https://tulakand.github.io/spark-demo/katalog.html">
+    <meta property="og:image" content="https://tulakand.github.io/spark-demo/assets/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/logo-spark.png">
+    <link rel="apple-touch-icon" href="assets/logo-spark.png">
+    <meta name="theme-color" content="#008080">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #111111; }
+        h1, h2, h3, .font-headline { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-[#111111] antialiased overflow-x-hidden min-h-screen flex flex-col">
+        <!-- Top Bar Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <a href="index.html" aria-label="Spark Apparel Sublimation" class="flex-shrink-0">
+                <img height="225" width="1024" src="assets/spark_logo.png" alt="Spark Apparel Sublimation" class="h-8 w-auto object-contain">
+            </a>
+            <nav class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider" aria-label="Navigasi utama">
+                <a href="product.html" class="transition hover:text-[#008080]">Product</a>
+                <a href="katalog.html" class="transition text-[#008080]" aria-current="page">Katalog</a>
+                <a href="portofolio.html" class="transition hover:text-[#008080]">Portofolio</a>
+                <a href="index.html#tentang-kami" class="transition hover:text-[#008080]">Tentang Kami</a>
+            </nav>
+            <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20konsultasi%20produk%20custom." target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center bg-[#111111] text-white px-5 py-2.5 rounded-full text-xs font-medium whitespace-nowrap hover:bg-[#005A5A] transition">Hubungi Kami</a>
+            <div class="flex items-center gap-4">
+                <a href="index.html" id="backLink" onclick="history.back(); return false;" aria-label="Kembali" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#008080] transition">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+                    <span class="hidden sm:inline">Kembali</span>
+                </a>
+                <span class="hidden sm:block h-4 w-px bg-gray-300" aria-hidden="true"></span>
+                <a href="index.html" aria-label="Beranda" class="inline-flex items-center gap-2 text-sm font-semibold hover:text-[#008080] transition">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18m0 0l-7-7m7 7l-7 7"/></svg>
+                    <span class="hidden sm:inline">Beranda</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-12 pb-24">
+        <header class="text-center mb-10">
+            <h1 class="font-headline font-black text-4xl md:text-6xl uppercase tracking-tighter">PRICELIST &amp; KATALOG</h1>
+        </header>
+
+        <!-- Sub-Navigasi (5 Tabs) -->
+        <div class="border-b border-gray-200 mb-12 overflow-x-auto">
+            <div class="flex justify-start md:justify-center space-x-8 min-w-max px-2" role="tablist">
+                <button type="button" role="tab" id="tabbtn-kaos" aria-controls="tab-kaos" aria-selected="true" data-target="tab-kaos" tabindex="0" class="cat-tab-btn pb-4 text-sm font-headline font-extrabold uppercase tracking-wider border-b-4 border-[#008080] text-[#111111] transition">KAOS</button>
+                <button type="button" role="tab" id="tabbtn-jersey" aria-controls="tab-jersey" aria-selected="false" data-target="tab-jersey" tabindex="-1" class="cat-tab-btn pb-4 text-sm font-headline font-extrabold uppercase tracking-wider border-b-4 border-transparent text-gray-600 hover:text-[#111111] transition">JERSEY</button>
+                <button type="button" role="tab" id="tabbtn-kemeja" aria-controls="tab-kemeja" aria-selected="false" data-target="tab-kemeja" tabindex="-1" class="cat-tab-btn pb-4 text-sm font-headline font-extrabold uppercase tracking-wider border-b-4 border-transparent text-gray-600 hover:text-[#111111] transition">KEMEJA</button>
+                <button type="button" role="tab" id="tabbtn-bendera" aria-controls="tab-bendera" aria-selected="false" data-target="tab-bendera" tabindex="-1" class="cat-tab-btn pb-4 text-sm font-headline font-extrabold uppercase tracking-wider border-b-4 border-transparent text-gray-600 hover:text-[#111111] transition">BENDERA</button>
+                <button type="button" role="tab" id="tabbtn-lainnya" aria-controls="tab-lainnya" aria-selected="false" data-target="tab-lainnya" tabindex="-1" class="cat-tab-btn pb-4 text-sm font-headline font-extrabold uppercase tracking-wider border-b-4 border-transparent text-gray-600 hover:text-[#111111] transition">LAINNYA</button>
+            </div>
+        </div>
+
+        <!-- TAB 1: KAOS -->
+        <section id="tab-kaos" role="tabpanel" aria-labelledby="tabbtn-kaos" tabindex="0" class="cat-tab-panel space-y-12">
+            <div>
+                <h2 class="font-headline font-black text-3xl uppercase tracking-tight">KAOS</h2>
+                <p class="text-sm text-gray-500 mt-1">Menggunakan sablon DTF premium</p>
+            </div>
+
+            <!-- Bahan -->
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Bahan</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="864" width="1152" src="assets/kaos.jpg" alt="Cotton Combed 30s" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Cotton Combed 30s</p></div>
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="864" width="1152" src="assets/featured-apparel.jpg" alt="Cotton Combed 24s" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Cotton Combed 24s</p></div>
+                </div>
+            </div>
+
+            <!-- Pricelist -->
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Pricelist</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[400px]">
+                        <thead><tr class="border-b-2 border-[#111111] text-xs uppercase tracking-wider text-gray-500"><th class="py-3 px-4">Bahan</th><th class="py-3 px-4">Harga</th></tr></thead>
+                        <tbody class="text-sm" data-section="11111111-1111-4111-8111-111111111101">
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Cotton Combed 30s (Dewasa) - Lengan Pendek</td><td class="py-3 px-4 font-bold">Mulai dari Rp 80.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Cotton Combed 30s (Dewasa) - Lengan Panjang</td><td class="py-3 px-4 font-bold">Mulai dari Rp 90.000</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Cotton Combed 24s (Dewasa) - Lengan Pendek</td><td class="py-3 px-4 font-bold">Mulai dari Rp 90.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Cotton Combed 24s (Dewasa) - Lengan Panjang</td><td class="py-3 px-4 font-bold">Mulai dari Rp 100.000</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Cotton Combed 30s (Anak) - Lengan Pendek</td><td class="py-3 px-4 font-bold text-[#008080]">Mulai dari Rp 60.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Cotton Combed 30s (Anak) - Lengan Panjang</td><td class="py-3 px-4 font-bold text-[#008080]">Mulai dari Rp 70.000</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Cotton Combed 24s (Anak) - Lengan Pendek</td><td class="py-3 px-4 font-bold text-[#008080]">Mulai dari Rp 70.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Cotton Combed 24s (Anak) - Lengan Panjang</td><td class="py-3 px-4 font-bold text-[#008080]">Mulai dari Rp 80.000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <ul class="mt-4 text-xs text-gray-600 space-y-1">
+                    <li>• Ukuran XXL +Rp 10.000</li><li>• Ukuran 3XL ke atas +Rp 5.000 per size</li>
+                </ul>
+                <div class="mt-5 bg-[#F5F5F5] border-l-4 border-[#008080] p-4 text-sm text-gray-700 space-y-1">
+                    <p>• Kuantitas lebih banyak bisa lebih murah.</p>
+                    <p>• Harga di atas belum termasuk biaya kustomisasi khusus (seperti potongan khusus, model khusus, bahan khusus, dll). Silakan konsultasikan dengan admin.</p>
+                </div>
+            </div>
+
+            <!-- Dual Size Chart (Dewasa & Anak Berdampingan) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-headline font-bold text-base uppercase mb-3">Size Chart Kaos Dewasa</h3>
+                    <div class="overflow-x-auto border border-gray-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead><tr class="bg-[#F5F5F5] border-b border-gray-200 text-xs uppercase text-gray-600"><th class="py-2 px-4">Size</th><th class="py-2 px-4">Panjang</th><th class="py-2 px-4">Lebar</th></tr></thead>
+                            <tbody>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">S</td><td class="py-2 px-4">69cm</td><td class="py-2 px-4">48cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">M</td><td class="py-2 px-4">71cm</td><td class="py-2 px-4">50cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">L</td><td class="py-2 px-4">73cm</td><td class="py-2 px-4">52cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XL</td><td class="py-2 px-4">75cm</td><td class="py-2 px-4">54cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">XXL</td><td class="py-2 px-4">77cm</td><td class="py-2 px-4">56cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">3XL</td><td class="py-2 px-4">79cm</td><td class="py-2 px-4">58cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">4XL</td><td class="py-2 px-4">81cm</td><td class="py-2 px-4">60cm</td></tr>
+                                <tr><td class="py-2 px-4 font-bold">5XL</td><td class="py-2 px-4">83cm</td><td class="py-2 px-4">62cm</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-headline font-bold text-base uppercase mb-3">Size Chart Kaos Anak</h3>
+                    <div class="overflow-x-auto border border-gray-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead><tr class="bg-[#F5F5F5] border-b border-gray-200 text-xs uppercase text-gray-600"><th class="py-2 px-4">Size</th><th class="py-2 px-4">Lebar</th><th class="py-2 px-4">Panjang</th><th class="py-2 px-4">Usia</th></tr></thead>
+                            <tbody>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">S Anak</td><td class="py-2 px-4">31cm</td><td class="py-2 px-4">39cm</td><td class="py-2 px-4">0-1 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">M Anak</td><td class="py-2 px-4">33cm</td><td class="py-2 px-4">42cm</td><td class="py-2 px-4">1-2 Tahun</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">L Anak</td><td class="py-2 px-4">36cm</td><td class="py-2 px-4">46cm</td><td class="py-2 px-4">2-3 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XL Anak</td><td class="py-2 px-4">39cm</td><td class="py-2 px-4">49cm</td><td class="py-2 px-4">3-5 Tahun</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">2XL Anak</td><td class="py-2 px-4">42cm</td><td class="py-2 px-4">56cm</td><td class="py-2 px-4">5-8 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XS Dewasa</td><td class="py-2 px-4">45cm</td><td class="py-2 px-4">67cm</td><td class="py-2 px-4">8-11 Tahun</td></tr>
+                                <tr><td class="py-2 px-4 font-bold">S Dewasa</td><td class="py-2 px-4">48cm</td><td class="py-2 px-4">70cm</td><td class="py-2 px-4">11-14 Tahun</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-4 text-center">
+                <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20tanya-tanya%20dulu%20soal%20Kaos." target="_blank" rel="noopener noreferrer" class="inline-block bg-[#111111] text-white px-10 py-4 rounded-full text-sm font-semibold hover:bg-[#005A5A] hover:scale-105 transition transform">Order Sekarang</a>
+            </div>
+        </section>
+
+        <!-- TAB 2: JERSEY -->
+        <section id="tab-jersey" role="tabpanel" aria-labelledby="tabbtn-jersey" tabindex="0" class="cat-tab-panel hidden space-y-12">
+            <h2 class="font-headline font-black text-3xl uppercase tracking-tight">JERSEY</h2>
+
+            <!-- Bahan -->
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Bahan</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="756" width="1344" src="assets/hero-apparel.jpg" alt="Dryfit Milano" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Dryfit Milano</p></div>
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="648" width="864" src="assets/jersey-detail.jpg" alt="Dryfit Brazil" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Dryfit Brazil</p></div>
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="756" width="1344" src="assets/hero-apparel.jpg" alt="Dryfit Benzema" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Dryfit Benzema</p></div>
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="864" width="1152" src="assets/featured-apparel.jpg" alt="Dryfit Waffle" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Dryfit Waffle</p></div>
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="648" width="864" src="assets/jersey-detail.jpg" alt="Embos Topo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Embos Topo</p></div>
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="864" width="1152" src="assets/featured-apparel.jpg" alt="Embos Straw" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Embos Straw</p></div>
+                </div>
+            </div>
+
+            <!-- Pricelist Atasan Dewasa -->
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Pricelist Atasan Dewasa</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[520px]">
+                        <thead><tr class="border-b-2 border-[#111111] text-xs uppercase tracking-wider text-gray-500"><th class="py-3 px-4">Model</th><th class="py-3 px-4">1–6 Pcs</th><th class="py-3 px-4">12–48 Pcs</th><th class="py-3 px-4">50–100 Pcs</th></tr></thead>
+                        <tbody class="text-sm" data-section="11111111-1111-4111-8111-111111111102">
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Pendek</td><td class="py-3 px-4 font-bold">Rp 100.000</td><td class="py-3 px-4 font-bold">Rp 85.000</td><td class="py-3 px-4 font-bold">Rp 80.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Panjang</td><td class="py-3 px-4 font-bold">Rp 110.000</td><td class="py-3 px-4 font-bold">Rp 95.000</td><td class="py-3 px-4 font-bold">Rp 90.000</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Pendek Raglan</td><td class="py-3 px-4 font-bold">Rp 115.000</td><td class="py-3 px-4 font-bold">Rp 95.000</td><td class="py-3 px-4 font-bold">Rp 90.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Panjang Raglan</td><td class="py-3 px-4 font-bold">Rp 125.000</td><td class="py-3 px-4 font-bold">Rp 105.000</td><td class="py-3 px-4 font-bold">Rp 100.000</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Pendek Wangki</td><td class="py-3 px-4 font-bold">Rp 130.000</td><td class="py-3 px-4 font-bold">Rp 115.000</td><td class="py-3 px-4 font-bold">Rp 110.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Panjang Wangki</td><td class="py-3 px-4 font-bold">Rp 140.000</td><td class="py-3 px-4 font-bold">Rp 125.000</td><td class="py-3 px-4 font-bold">Rp 120.000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Pricelist Atasan Anak -->
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4 text-[#008080]">Pricelist Atasan Anak</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[520px]">
+                        <thead><tr class="border-b-2 border-[#008080] text-xs uppercase tracking-wider text-gray-500"><th class="py-3 px-4">Model</th><th class="py-3 px-4">1–6 Pcs</th><th class="py-3 px-4">12–48 Pcs</th><th class="py-3 px-4">50–100 Pcs</th></tr></thead>
+                        <tbody class="text-sm" data-section="11111111-1111-4111-8111-111111111103">
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Pendek (Anak)</td><td class="py-3 px-4 font-bold">Rp 80.000</td><td class="py-3 px-4 font-bold">Rp 65.000</td><td class="py-3 px-4 font-bold">Rp 60.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Panjang (Anak)</td><td class="py-3 px-4 font-bold">Rp 90.000</td><td class="py-3 px-4 font-bold">Rp 75.000</td><td class="py-3 px-4 font-bold">Rp 70.000</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Pendek Raglan (Anak)</td><td class="py-3 px-4 font-bold">Rp 95.000</td><td class="py-3 px-4 font-bold">Rp 75.000</td><td class="py-3 px-4 font-bold">Rp 70.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Panjang Raglan (Anak)</td><td class="py-3 px-4 font-bold">Rp 105.000</td><td class="py-3 px-4 font-bold">Rp 85.000</td><td class="py-3 px-4 font-bold">Rp 80.000</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Pendek Wangki (Anak)</td><td class="py-3 px-4 font-bold">Rp 110.000</td><td class="py-3 px-4 font-bold">Rp 95.000</td><td class="py-3 px-4 font-bold">Rp 90.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Panjang Wangki (Anak)</td><td class="py-3 px-4 font-bold">Rp 120.000</td><td class="py-3 px-4 font-bold">Rp 105.000</td><td class="py-3 px-4 font-bold">Rp 100.000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Pricelist Stelan (Dewasa & Anak) -->
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Pricelist Stelan (Dewasa)</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[520px]">
+                        <thead><tr class="border-b-2 border-[#111111] text-xs uppercase tracking-wider text-gray-500"><th class="py-3 px-4">Model</th><th class="py-3 px-4">1–6 Pcs</th><th class="py-3 px-4">12–48 Pcs</th><th class="py-3 px-4">50–100 Pcs</th></tr></thead>
+                        <tbody class="text-sm" data-section="11111111-1111-4111-8111-111111111104">
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Stelan Semi</td><td class="py-3 px-4 font-bold">Rp 155.000</td><td class="py-3 px-4 font-bold">Rp 125.000</td><td class="py-3 px-4 font-bold">Rp 120.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Stelan Full Print</td><td class="py-3 px-4 font-bold">Rp 180.000</td><td class="py-3 px-4 font-bold">Rp 150.000</td><td class="py-3 px-4 font-bold">Rp 145.000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4 mt-8 text-[#008080]">Pricelist Stelan (Anak)</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[520px]">
+                        <thead><tr class="border-b-2 border-[#008080] text-xs uppercase tracking-wider text-gray-500"><th class="py-3 px-4">Model</th><th class="py-3 px-4">1–6 Pcs</th><th class="py-3 px-4">12–48 Pcs</th><th class="py-3 px-4">50–100 Pcs</th></tr></thead>
+                        <tbody class="text-sm">
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">Stelan Semi</td><td class="py-3 px-4 font-bold">Rp 135.000</td><td class="py-3 px-4 font-bold">Rp 105.000</td><td class="py-3 px-4 font-bold">Rp 100.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Stelan Full Print</td><td class="py-3 px-4 font-bold">Rp 160.000</td><td class="py-3 px-4 font-bold">Rp 130.000</td><td class="py-3 px-4 font-bold">Rp 125.000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <ul class="mt-4 text-xs text-gray-600 space-y-1">
+                    <li>• Jenis Pola Regular size chart standar.</li>
+                    <li>• Jenis Kerah O / V.</li>
+                    <li>• Jenis Kain (Milano, Brazil, Benzema, Waffle).</li>
+                    <li>• Jenis Kerah Polo / Wangki +Rp 10.000.</li>
+                    <li>• Jenis Pola Raglan / Boxy +Rp 10.000.</li>
+                    <li>• Jenis Bahan lain (Embos Topo / Straw) +Rp 5.000.</li>
+                </ul>
+                <div class="mt-5 bg-[#F5F5F5] border-l-4 border-[#008080] p-4 text-sm text-gray-700 space-y-1">
+                    <p>• Kuantitas lebih banyak bisa lebih murah.</p>
+                    <p>• Harga di atas belum termasuk biaya kustomisasi khusus (seperti potongan khusus, model khusus, bahan khusus, dll). Silakan konsultasikan dengan admin.</p>
+                </div>
+            </div>
+
+            <!-- Dual Size Chart Jersey (Dewasa & Anak Berdampingan) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-headline font-bold text-base uppercase mb-3">Size Chart Jersey Dewasa</h3>
+                    <div class="overflow-x-auto border border-gray-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead><tr class="bg-[#F5F5F5] border-b border-gray-200 text-xs uppercase text-gray-600"><th class="py-2 px-4">Size</th><th class="py-2 px-4">Panjang</th><th class="py-2 px-4">Lebar</th></tr></thead>
+                            <tbody>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">S</td><td class="py-2 px-4">69cm</td><td class="py-2 px-4">48cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">M</td><td class="py-2 px-4">71cm</td><td class="py-2 px-4">50cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">L</td><td class="py-2 px-4">73cm</td><td class="py-2 px-4">52cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XL</td><td class="py-2 px-4">75cm</td><td class="py-2 px-4">54cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">XXL</td><td class="py-2 px-4">77cm</td><td class="py-2 px-4">56cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">3XL</td><td class="py-2 px-4">79cm</td><td class="py-2 px-4">58cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">4XL</td><td class="py-2 px-4">81cm</td><td class="py-2 px-4">60cm</td></tr>
+                                <tr><td class="py-2 px-4 font-bold">5XL</td><td class="py-2 px-4">83cm</td><td class="py-2 px-4">62cm</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-headline font-bold text-base uppercase mb-3">Size Chart Jersey Anak</h3>
+                    <div class="overflow-x-auto border border-gray-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead><tr class="bg-[#F5F5F5] border-b border-gray-200 text-xs uppercase text-gray-600"><th class="py-2 px-4">Size</th><th class="py-2 px-4">Lebar</th><th class="py-2 px-4">Panjang</th><th class="py-2 px-4">Usia</th></tr></thead>
+                            <tbody>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">S Anak</td><td class="py-2 px-4">31cm</td><td class="py-2 px-4">39cm</td><td class="py-2 px-4">0-1 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">M Anak</td><td class="py-2 px-4">33cm</td><td class="py-2 px-4">42cm</td><td class="py-2 px-4">1-2 Tahun</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">L Anak</td><td class="py-2 px-4">36cm</td><td class="py-2 px-4">46cm</td><td class="py-2 px-4">2-3 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XL Anak</td><td class="py-2 px-4">39cm</td><td class="py-2 px-4">49cm</td><td class="py-2 px-4">3-5 Tahun</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">2XL Anak</td><td class="py-2 px-4">42cm</td><td class="py-2 px-4">56cm</td><td class="py-2 px-4">5-8 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XS Dewasa</td><td class="py-2 px-4">45cm</td><td class="py-2 px-4">67cm</td><td class="py-2 px-4">8-11 Tahun</td></tr>
+                                <tr><td class="py-2 px-4 font-bold">S Dewasa</td><td class="py-2 px-4">48cm</td><td class="py-2 px-4">70cm</td><td class="py-2 px-4">11-14 Tahun</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-4 text-center">
+                <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20tanya-tanya%20dulu%20soal%20Jersey." target="_blank" rel="noopener noreferrer" class="inline-block bg-[#111111] text-white px-10 py-4 rounded-full text-sm font-semibold hover:bg-[#005A5A] hover:scale-105 transition transform">Order Sekarang</a>
+            </div>
+        </section>
+
+        <!-- TAB 3: KEMEJA -->
+        <section id="tab-kemeja" role="tabpanel" aria-labelledby="tabbtn-kemeja" tabindex="0" class="cat-tab-panel hidden space-y-12">
+            <h2 class="font-headline font-black text-3xl uppercase tracking-tight">KEMEJA</h2>
+
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Bahan</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="group"><div class="aspect-square overflow-hidden bg-gray-100 mb-2"><img decoding="async" loading="lazy" height="864" width="1152" src="assets/kemeja.jpg" alt="Bahan Dril" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div><p class="font-bold text-sm">Bahan Dril</p></div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Pricelist</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[400px]">
+                        <thead><tr class="border-b-2 border-[#111111] text-xs uppercase tracking-wider text-gray-500"><th class="py-3 px-4">Bahan &amp; Kategori</th><th class="py-3 px-4">Harga</th></tr></thead>
+                        <tbody class="text-sm" data-section="11111111-1111-4111-8111-111111111105">
+                            <tr class="bg-white"><td class="py-3.5 px-4 font-semibold">Dril (Dewasa) - Lengan Pendek</td><td class="py-3.5 px-4 font-bold">Mulai dari Rp 160.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3.5 px-4 font-semibold">Dril (Dewasa) - Lengan Panjang</td><td class="py-3.5 px-4 font-bold">Mulai dari Rp 170.000</td></tr>
+                            <tr class="bg-white"><td class="py-3.5 px-4 font-semibold">Dril (Anak) - Lengan Pendek</td><td class="py-3.5 px-4 font-bold text-[#008080]">Mulai dari Rp 140.000</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3.5 px-4 font-semibold">Dril (Anak) - Lengan Panjang</td><td class="py-3.5 px-4 font-bold text-[#008080]">Mulai dari Rp 150.000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <ul class="mt-4 text-xs text-gray-600 space-y-1">
+                    <li>• Lengan Panjang +Rp 10.000</li>
+                    <li>• Ukuran XXL +Rp 10.000</li>
+                    <li>• Ukuran 3XL ke atas +Rp 5.000 per size</li>
+                </ul>
+                <div class="mt-5 bg-[#F5F5F5] border-l-4 border-[#008080] p-4 text-sm text-gray-700 space-y-1">
+                    <p>• Harga Anak sudah otomatis dipotong Rp 20.000 dari harga Dewasa.</p>
+                    <p>• Kuantitas lebih banyak bisa lebih murah.</p>
+                    <p>• Harga di atas belum termasuk biaya kustomisasi khusus (seperti potongan khusus, model khusus, bahan khusus, dll). Silakan konsultasikan dengan admin.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-headline font-bold text-base uppercase mb-3">Size Chart Kemeja Dewasa</h3>
+                    <div class="overflow-x-auto border border-gray-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead><tr class="bg-[#F5F5F5] border-b border-gray-200 text-xs uppercase text-gray-600"><th class="py-2 px-4">Size</th><th class="py-2 px-4">Panjang</th><th class="py-2 px-4">Lebar</th></tr></thead>
+                            <tbody>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">S</td><td class="py-2 px-4">70cm</td><td class="py-2 px-4">49cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">M</td><td class="py-2 px-4">72cm</td><td class="py-2 px-4">51cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">L</td><td class="py-2 px-4">74cm</td><td class="py-2 px-4">53cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XL</td><td class="py-2 px-4">76cm</td><td class="py-2 px-4">55cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">XXL</td><td class="py-2 px-4">78cm</td><td class="py-2 px-4">57cm</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">3XL</td><td class="py-2 px-4">80cm</td><td class="py-2 px-4">59cm</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">4XL</td><td class="py-2 px-4">82cm</td><td class="py-2 px-4">61cm</td></tr>
+                                <tr><td class="py-2 px-4 font-bold">5XL</td><td class="py-2 px-4">84cm</td><td class="py-2 px-4">63cm</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-headline font-bold text-base uppercase mb-3">Size Chart Kemeja Anak</h3>
+                    <div class="overflow-x-auto border border-gray-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead><tr class="bg-[#F5F5F5] border-b border-gray-200 text-xs uppercase text-gray-600"><th class="py-2 px-4">Size</th><th class="py-2 px-4">Lebar</th><th class="py-2 px-4">Panjang</th><th class="py-2 px-4">Usia</th></tr></thead>
+                            <tbody>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">S Anak</td><td class="py-2 px-4">32cm</td><td class="py-2 px-4">40cm</td><td class="py-2 px-4">0-1 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">M Anak</td><td class="py-2 px-4">34cm</td><td class="py-2 px-4">43cm</td><td class="py-2 px-4">1-2 Tahun</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">L Anak</td><td class="py-2 px-4">37cm</td><td class="py-2 px-4">47cm</td><td class="py-2 px-4">2-3 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XL Anak</td><td class="py-2 px-4">40cm</td><td class="py-2 px-4">50cm</td><td class="py-2 px-4">3-5 Tahun</td></tr>
+                                <tr class="border-b border-gray-100"><td class="py-2 px-4 font-bold">2XL Anak</td><td class="py-2 px-4">43cm</td><td class="py-2 px-4">57cm</td><td class="py-2 px-4">5-8 Tahun</td></tr>
+                                <tr class="border-b border-gray-100 bg-[#F5F5F5]/60"><td class="py-2 px-4 font-bold">XS Dewasa</td><td class="py-2 px-4">46cm</td><td class="py-2 px-4">68cm</td><td class="py-2 px-4">8-11 Tahun</td></tr>
+                                <tr><td class="py-2 px-4 font-bold">S Dewasa</td><td class="py-2 px-4">49cm</td><td class="py-2 px-4">71cm</td><td class="py-2 px-4">11-14 Tahun</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-4 text-center">
+                <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20tanya-tanya%20dulu%20soal%20Kemeja." target="_blank" rel="noopener noreferrer" class="inline-block bg-[#111111] text-white px-10 py-4 rounded-full text-sm font-semibold hover:bg-[#005A5A] hover:scale-105 transition transform">Order Sekarang</a>
+            </div>
+        </section>
+
+        <!-- TAB 4: BENDERA -->
+        <section id="tab-bendera" role="tabpanel" aria-labelledby="tabbtn-bendera" tabindex="0" class="cat-tab-panel hidden space-y-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="font-headline font-black text-3xl uppercase tracking-tight">BENDERA</h2>
+                    <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                        Bendera custom full sublimasi untuk komunitas, sekolah, event, dan kantor.
+                        Warna dan desain bebas, termasuk logo serta teks.
+                    </p>
+                    <ul class="mt-4 text-sm text-gray-700 space-y-2">
+                        <li>• Cetak full color, dua sisi (opsional).</li>
+                        <li>• Finishing jahit tepi rapi dan kuat.</li>
+                        <li>• Bisa dipasang di tiang, dinding, atau backdrop.</li>
+                    </ul>
+                </div>
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                    <img height="824" width="592" src="assets/bendera.jpg" alt="Bendera custom satin dan mesh" loading="lazy" decoding="async"
+                        class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Pilihan Bahan</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="border border-gray-200 p-5 bg-white">
+                        <h4 class="font-headline font-extrabold uppercase">Satin Premium</h4>
+                        <p class="text-sm text-gray-600 mt-2">Permukaan halus dan sedikit berkilau. Cocok untuk bendera indoor, dekorasi panggung, dan suvenir.</p>
+                    </div>
+                    <div class="border border-gray-200 p-5 bg-white">
+                        <h4 class="font-headline font-extrabold uppercase">Mesh Outdoor</h4>
+                        <p class="text-sm text-gray-600 mt-2">Berpori sehingga tembus angin. Cocok untuk bendera luar ruang dan tiang tinggi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Ukuran Umum</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[420px]">
+                        <thead><tr class="border-b-2 border-[#111111] text-xs uppercase tracking-wider text-gray-500"><th class="py-3 px-4">Ukuran</th><th class="py-3 px-4">Cocok Untuk</th><th class="py-3 px-4">Finishing</th></tr></thead>
+                        <tbody class="text-sm">
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">60 × 90 cm</td><td class="py-3 px-4">Meja, ruang kelas, dekorasi</td><td class="py-3 px-4">Jahit tepi / ring</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">90 × 150 cm</td><td class="py-3 px-4">Tiang standar, event komunitas</td><td class="py-3 px-4">Jahit tepi / tali</td></tr>
+                            <tr class="bg-white"><td class="py-3 px-4 font-semibold">120 × 180 cm</td><td class="py-3 px-4">Panggung, lapangan, sekolah</td><td class="py-3 px-4">Jahit tepi / tali</td></tr>
+                            <tr class="bg-[#F5F5F5]"><td class="py-3 px-4 font-semibold">Custom</td><td class="py-3 px-4">Menyesuaikan kebutuhan</td><td class="py-3 px-4">Diskusikan dengan admin</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="mt-5 bg-[#F5F5F5] border-l-4 border-[#008080] p-4 text-sm text-gray-700 space-y-1">
+                    <p>• Harga menyesuaikan ukuran, bahan, jumlah, dan finishing.</p>
+                    <p>• Kirim desain atau referensi lewat WhatsApp untuk penawaran resmi.</p>
+                </div>
+            </div>
+
+            <div class="pt-2 text-center">
+                <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20tanya%20harga%20Bendera%20custom." target="_blank" rel="noopener noreferrer" class="inline-block bg-[#111111] text-white px-10 py-4 rounded-full text-sm font-semibold hover:bg-[#005A5A] hover:scale-105 transition transform">Minta Penawaran Bendera</a>
+            </div>
+        </section>
+
+        <!-- TAB 5: LAINNYA -->
+        <section id="tab-lainnya" role="tabpanel" aria-labelledby="tabbtn-lainnya" tabindex="0" class="cat-tab-panel hidden space-y-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="font-headline font-black text-3xl uppercase tracking-tight">LAINNYA</h2>
+                    <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                        Merchandise dan perlengkapan event dengan desain yang bisa disesuaikan:
+                        lanyard, topi, spanduk, tote bag, dan lainnya.
+                    </p>
+                    <ul class="mt-4 text-sm text-gray-700 space-y-2">
+                        <li>• Desain bebas, bisa mengikuti logo komunitas atau perusahaan.</li>
+                        <li>• Cocok untuk suvenir, seminar, turnamen, dan gathering.</li>
+                        <li>• Pesanan dalam jumlah banyak tersedia harga khusus.</li>
+                    </ul>
+                </div>
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                    <img height="804" width="560" src="assets/lanyard.jpg" alt="Lanyard custom dengan desain geometris" loading="lazy" decoding="async"
+                        class="w-full h-full object-cover object-center">
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-headline font-extrabold text-lg uppercase mb-4">Produk yang Bisa Dipesan</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="border border-gray-200 p-5 bg-white">
+                        <h4 class="font-headline font-extrabold uppercase">Lanyard</h4>
+                        <p class="text-sm text-gray-600 mt-2">Tali ID card dengan cetak penuh, pilihan tali dan hook.</p>
+                    </div>
+                    <div class="border border-gray-200 p-5 bg-white">
+                        <h4 class="font-headline font-extrabold uppercase">Topi</h4>
+                        <p class="text-sm text-gray-600 mt-2">Topi event atau komunitas dengan bordir atau sablon.</p>
+                    </div>
+                    <div class="border border-gray-200 p-5 bg-white">
+                        <h4 class="font-headline font-extrabold uppercase">Spanduk</h4>
+                        <p class="text-sm text-gray-600 mt-2">Spanduk dan backdrop sesuai ukuran kebutuhan.</p>
+                    </div>
+                    <div class="border border-gray-200 p-5 bg-white">
+                        <h4 class="font-headline font-extrabold uppercase">Tote Bag</h4>
+                        <p class="text-sm text-gray-600 mt-2">Tas kanvas atau spunbond dengan desain custom.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#F5F5F5] border-l-4 border-[#008080] p-4 text-sm text-gray-700 space-y-1">
+                <p>• Harga menyesuaikan bahan, ukuran, jumlah, dan tingkat kerumitan desain.</p>
+                <p>• Kirim kebutuhan dan jumlah pesanan lewat WhatsApp untuk penawaran resmi.</p>
+            </div>
+
+            <div class="pt-2 text-center">
+                <a href="https://wa.me/6285138727374?text=Halo%20Spark,%20saya%20mau%20tanya%20harga%20produk%20merchandise%20custom." target="_blank" rel="noopener noreferrer" class="inline-block bg-[#111111] text-white px-10 py-4 rounded-full text-sm font-semibold hover:bg-[#005A5A] hover:scale-105 transition transform">Minta Penawaran Merchandise</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-8 text-center text-xs text-gray-600">
+        <p>Copyright &copy; 2026 Spark Apparel. All rights reserved. | Lokasi: Subang, Jawa Barat, Indonesia</p>
+        <p class="mt-2"><a href="mailto:cust.spark@gmail.com" class="hover:text-[#111111]">cust.spark@gmail.com</a></p>
+    </footer>
+
+    <!-- Supabase (pricelist dinamis) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/katalog.js"></script>
+<script src="js/animations.js" defer></script>
+</body>
+</html>
